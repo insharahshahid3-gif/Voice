@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VOICE school demo</title>
+<meta name="claude:search" content="A clickable demo of VOICE, a school ideas site. Students post and vote on ideas, a popular idea is tried at school for two weeks, then everyone votes to keep it or drop it. Burgundy, pink and white, with a crowd chart of small figures. Also called a student council suggestion board or feedback platform. Uses an invented school and sample numbers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="p" viewBox="0 0 10 12"><circle cx="5" cy="3.4" r="2.4"/><path d="M1 11.5V10a4 3.6 0 0 1 8 0v1.5z"/></symbol></svg>
+
+<section class="band" id="trial"><div class="in">
+  <nav><b>VOICE</b><a href="#ideas">Ideas</a><a href="#results">Results</a></nav>
+  <div class="hero"><div id="about"></div><div id="crowd"></div><div id="vote" aria-live="polite"></div></div>
+</div></section>
+
+<section class="band" id="ideas"><div class="in">
+  <div class="head"><h2>What should we try next?</h2><p>An idea with 50 votes goes to the student council. If the school agrees, we try it for two weeks.</p></div>
+  <form id="form"><input id="new" maxlength="70" autocomplete="off" aria-label="Your idea" placeholder="Your idea"><button class="act">Post idea</button></form>
+  <p id="say" role="status"></p>
+  <ul id="list"></ul>
+</div></section>
+
+<section class="band" id="results"><div class="in">
+  <div class="head"><h2>What happened to our ideas</h2></div>
+  <div class="nums" id="nums"></div><ul id="done"></ul>
+</div></section>
+
+<footer class="band"><div class="in">
+  <p><strong>Is it something serious, like bullying?</strong> Please don't post it here. Talk to a teacher or another adult you trust.</p>
+  <p>This is a demo. Chinar Hill School is invented, and all the ideas and numbers are samples. Nothing you type is sent to anyone.</p>
+  <button class="link" id="reset">Start the demo again</button>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
